@@ -160,7 +160,7 @@ function headerHtml(fm: Frontmatter): string {
 	const dateRow = fm.pubDate
 		? `<span>发布于 <time>${fmtDate(fm.pubDate)}</time></span>${
 				fm.updatedDate
-					? `<span> · 更新于 <time>${fmtDate(fm.updatedDate)}</time></span>`
+					? `<span>更新于 <time>${fmtDate(fm.updatedDate)}</time></span>`
 					: ''
 			}`
 		: '';

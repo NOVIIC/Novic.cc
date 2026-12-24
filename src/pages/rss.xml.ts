@@ -37,12 +37,12 @@ export async function GET(context: APIContext) {
 		})),
 		...notes.map((note) => {
 			const topicTitle = topicTitleBySlug.get(note.id.split('/')[0]);
-			// 标题前缀主题名，让 RSS 阅读器中能直接看到「主题 · 文章」层级关系；
+			// 标题前缀主题名，让 RSS 阅读器中能直接看到「主题 - 文章」层级关系；
 			// categories 同时保留主题，便于按主题聚合订阅。
 			return {
 				id: note.id,
 				title: topicTitle
-					? `${topicTitle} · ${note.data.title}`
+					? `${topicTitle} - ${note.data.title}`
 					: note.data.title,
 				description: note.data.description,
 				pubDate: note.data.pubDate,

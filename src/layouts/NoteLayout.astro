@@ -16,7 +16,7 @@ interface Props {
 const { note, headings, topic, topicTitle, isIntro = false } = Astro.props;
 const { description, pubDate, updatedDate, tags } = note.data;
 const displayTitle = isIntro ? '前言' : note.data.title;
-const pageTitle = isIntro ? `${topicTitle} · ${SITE_TITLE}` : note.data.title;
+const pageTitle = isIntro ? `${topicTitle} - ${SITE_TITLE}` : note.data.title;
 const fallbackHref = isIntro ? '/notes/' : `/notes/${topic}/intro/`;
 
 const navTopics = await getNotesTree();

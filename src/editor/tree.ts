@@ -126,7 +126,7 @@ export class TreeView {
 				? ''
 				: 'text-white/35');
 		label.textContent = node.meta?.title
-			? `${node.name} · ${node.meta.title}`
+			? `${node.name}（${node.meta.title}）`
 			: node.name;
 		row.appendChild(label);
 
